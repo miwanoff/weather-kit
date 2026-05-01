@@ -6,7 +6,7 @@ import logo from "./assets/images/logo.png";
 
 const api = {
   key: process.env.REACT_APP_WEATHER_API_KEY,
-  base: "http://api.openweathermap.org/data/2.5/",
+  base: "https://api.openweathermap.org/data/2.5/",
   icon: "https://openweathermap.org/img/w",
 };
 
